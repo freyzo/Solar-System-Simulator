@@ -4,7 +4,7 @@ Interactive 3D solar system visualization with OpenGL, featuring planetary orbit
 
 ## Preview
 
-![Solar System Simulator](https://imgur.com/example-solar-system.png)
+![Solar System Simulator](solar.gif)
 
 ## Why This Project
 

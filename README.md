@@ -72,3 +72,7 @@ make
 - Enable/disable depth cueing and fog effects
 - Debug mode toggle
 - Reset view and quit options
+
+## Contact
+
+For questions or collaboration opportunities, please visit: [https://www.freyazou.com/contact/](https://www.freyazou.com/contact/)
